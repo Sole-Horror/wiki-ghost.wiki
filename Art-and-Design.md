@@ -10,9 +10,17 @@
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163582365-082f837d-c667-456f-a846-a764f06871c0.png" width="877" height="620">
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163586307-e1ef887f-c743-4a51-877c-1ab0a8634e03.png" width="480" height="270">
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163586329-bf80a3ee-b955-472a-80d3-24ea426a3c6a.png" width="480" height="270">
+
 ## Character Design
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585626-54afb3b3-5dd2-43d0-ad3f-e727067b2828.png" width="620.125" height="438.5">
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585549-cd45ee4a-fe27-43e9-8a9d-92cc30ee534e.png" width="620.125" height="438.5">
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585564-3f10c70b-ade0-4f97-9db3-d57a21701c5f.png" width="456.25" height="490.25">
 
 ## Creature Design
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163586687-8ef1a56b-9874-47a8-9403-169a797c8393.png" width="620.125" height="438.5">
 
 ## Font Design
 
