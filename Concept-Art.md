@@ -6,4 +6,4 @@
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163581203-3bd3ff04-47bc-4198-8fbc-4f6bd39a773c.png" width="511.5" height="379">
 
-<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163582365-082f837d-c667-456f-a846-a764f06871c0.png" width="1754" height="1240">
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163582365-082f837d-c667-456f-a846-a764f06871c0.png" width="1240" height="1754">
