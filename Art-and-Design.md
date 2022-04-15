@@ -16,8 +16,16 @@
 
 ## Character Design
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585626-54afb3b3-5dd2-43d0-ad3f-e727067b2828.png" width="620.125" height="438.5">
+
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585549-cd45ee4a-fe27-43e9-8a9d-92cc30ee534e.png" width="620.125" height="438.5">
+
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163585564-3f10c70b-ade0-4f97-9db3-d57a21701c5f.png" width="456.25" height="490.25">
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587125-6401beac-4971-4d6e-87ac-c942d2275d06.png" width="620.125" height="438.5">
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163586962-e19915ea-864f-4c76-a4f2-ee16eacdc5bc.png" width="620.125" height="438.5">
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587143-4c7dc842-40c6-4996-bb01-83916820cb54.png" width="620.125" height="438.5">
 
 ## Creature Design
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163586687-8ef1a56b-9874-47a8-9403-169a797c8393.png" width="620.125" height="438.5">
@@ -31,5 +39,10 @@
 
 ## UI Design
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587447-9ba1cbbc-6142-4aee-be31-8c8cdabe03c8.png" width="383" height="804">
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587480-3ce57916-ce08-421c-912d-aa5319c3e1cf.png" width="480" height="270">
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587511-bed3728f-e7dc-4212-b25d-a29c2596fa30.png" width="480" height="270">
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587497-0d9f4ed7-49cc-4c80-a325-3447f99c6f11.png" width="480" height="270">
