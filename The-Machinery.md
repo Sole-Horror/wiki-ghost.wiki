@@ -7,3 +7,8 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 # Mechanics
 ## Possession
+The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object.
+
+### Possessable Objects
+
+### Enemies
