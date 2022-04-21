@@ -11,4 +11,7 @@ The ghost is able to take possession of creatures and objects within the Interst
 
 ### Possessable Objects
 
-### Enemies
+## Enemies
+### Pusher (WIP name)
+A large creature. When possessed, Pushers can be used to push objects in the world. 
+*Possessable
