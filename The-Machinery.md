@@ -17,9 +17,20 @@ As a ghost, the player will be able to move without being restricted by ordinary
 ### Possession
 The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object.
 
-### Possessable Objects
-
 # Enemies
-### Pusher (WIP name)
+## Aggressive Creature
+An enemy that patrols the map and attacks Lily if she moves too close to it. It acts as the main threat to Lily's survival throughout the game.
+
+Although it is possessable, it does not provide the player with any unique abilities as opposed to the other creatures. Instead, the player will be able to move the creature away from Lily's path.
+
+## Pusher (WIP name)
 A large creature. When possessed, Pushers can be used to push objects in the world. 
 *Possessable
+
+## Monkey Creature
+An enemy that will function as the main platforming creature used by the player. Whilst not possessed, they will be static and will attack Lily if she moves too close.
+
+Upon being possessed, the player unlocks the ability to:
+* Climb up platforms
+* Swing from vines
+* Pick up items
