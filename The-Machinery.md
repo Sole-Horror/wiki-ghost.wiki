@@ -43,7 +43,7 @@ Upon being possessed, the player unlocks the ability to:
 * Pick up items
 
 ## Boulder Spewer
-A creature which spews forth rolling projectiles. When active, the creature create rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact.
+A creature which spews forth rolling projectiles. When active, the creature creates rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact. Otherwise the projectile will crumble upon colliding with a wall. When possessed, the player can manually fire the boulders. Boulders fired in this manner are harmless to Lily.
 
 ***
 
