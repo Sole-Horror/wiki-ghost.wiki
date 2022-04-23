@@ -87,25 +87,33 @@ A platform which is able to move up and down. Upon being possessed, the player w
 Areas scattered across levels where Lily is able to stand in without fear of being attacked by the wandering threats. 
 
 ## Impassable Walls
+Walls that are [sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#seals), preventing the ghost from passing through them. 
 
 ## Raiseable Walls
+Possessable walls which can be raised to open up a pathway. Depending on the level design, the wall may block off another path once raised.
 
 ## Rotatable Platforms
+Possessable platforms which can be rotated in a direction. If combined with the [seedlings](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#seedlings), it will alter how they will grow.
 
 ## Seesaw Platforms
+A platform that can be weighed down, creating a diagonal platform.
 
 ## Puzzle Mechanics
 
-### Doors
--
+### Locked Doors
+Doors which require keys to be collected and used to open them. 
 
 ### Seals
 Markings that repeal the Ghost. Sealed objects, creatures and walls cannot be possessed or passed through without removing the seals.
 
 ### Flowers
--
+A collectible which will be placed in various levels. The player can collect flowers which will unlock information that expands upon the [narrative](https://github.com/Sole-Horror/wiki-ghost/wiki/Narrative).
+
+It will be an optional task that players can attempt.
 
 ### Fog
+Fog will obstruct the vision of the [ghost](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#the-ghost), causing players to be unable to see certain areas of the level.
 
+This may be combined with [seals](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#seals) as to create a way to remove the fog.
 
 ***
