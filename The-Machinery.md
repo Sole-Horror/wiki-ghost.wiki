@@ -42,6 +42,9 @@ Upon being possessed, the player unlocks the ability to:
 * Swing from vines
 * Pick up items
 
+## Boulder Spewer
+A creature which spews forth rolling projectiles. When active, the creature create rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact.
+
 ***
 
 # The Level
