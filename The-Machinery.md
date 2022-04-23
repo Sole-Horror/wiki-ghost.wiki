@@ -7,7 +7,7 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 # The Player
 ## The Ghost
-The player will play as the ghost of the Interstice. 
+The Ghost is the protagonist and player controlled character of Lost Lily.
 
 ### Incorporeal Body
 As a ghost, the player will be able to move without being restricted by ordinary platformer mechanics. This includes being able to:
