@@ -46,6 +46,14 @@ Upon being possessed, the player unlocks the ability to:
 ## Boulder Spewer
 A creature which spews forth rolling projectiles. When active, the creature creates rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact. Otherwise the projectile will crumble upon colliding with a wall. When possessed, the player can manually fire the boulders. Boulders fired in this manner are harmless to Lily.
 
+## Bubble Spewer
+
+## Pop Up Enemy
+
+## Small Creature
+
+## Stalking Enemy
+
 ***
 
 # The Level
@@ -72,6 +80,14 @@ A platform which is able to move up and down. Upon being possessed, the player w
 ## Safe Zones
 Areas scattered across levels where Lily is able to stand in without fear of being attacked by the wandering threats. 
 
+## Impassable Walls
+
+## Raiseable Walls
+
+## Rotatable Platforms
+
+## Seesaw Platforms
+
 ## Puzzle Mechanics
 
 ### Doors
@@ -82,6 +98,8 @@ Markings that repeal the Ghost. Sealed objects, creatures and walls cannot be po
 
 ### Flowers
 -
+
+### Fog
 
 
 ***
