@@ -5,20 +5,21 @@ Present as a clearly and consistently formatted combination of images, diagrams 
 Sometimes a diagram or flowchart can more quickly communicate mechanical ideas than words alone. Consider also using Finite State Machines (FSMs) in these cases.
 Link these pages to and from relevant Trello cards in your team's board, so that team members working on tasks can refer easily to the documentation.
 
-# The Player
+
 ## The Ghost
-The Ghost is the protagonist and player controlled character of Lost Lily.
+The Ghost is the protagonist and player controlled character of Lost Lily. 
 
 ### Incorporeal Body
-As a ghost, the player will be able to move without being restricted by ordinary platformer mechanics. This includes being able to:
+As the ghost, the player will be able to move without being hindered by obstacles. This includes being able to:
 * Move without being affected by gravity
 * Move through walls, objects and other characters
+However, the Ghost cannot pass through "Sealed" Objects or Walls.
 
 ### Possession
-The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object.
+The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. 
 
 ## Lily
-The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods 
+The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods.[Sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery/_edit#seals)
 
 ### The Butterfly
 -
@@ -32,10 +33,10 @@ An enemy that patrols the map and attacks Lily if she moves too close to it. It 
 Although it is possessable, it does not provide the player with any unique abilities as opposed to the other creatures. Instead, the player will be able to move the creature away from Lily's path.
 
 ## Pusher (WIP name)
-A large creature. When possessed, Pushers can be used to push objects in the world. 
+A large creature with . When possessed, Pushers can be used to push objects in the world. 
 *Possessable
 
-## Monkey Creature
+## Monkey Creature (WIP name)
 An enemy that will function as the main platforming creature used by the player. Whilst not possessed, they will be static and will attack Lily if she moves too close.
 
 Upon being possessed, the player unlocks the ability to:
@@ -70,7 +71,7 @@ Upon being possessed, the player unlocks the ability to:
 -
 
 ### Seals
--
+Markings that repeal the Ghost. Sealed objects, creatures and walls cannot be possessed or passed through without removing the seals.
 
 ### Flowers
 -
