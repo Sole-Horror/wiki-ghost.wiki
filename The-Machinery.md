@@ -27,10 +27,9 @@ The escort target of the game is Lily. The player will be unable to directly con
 ***
 
 # The Enemy
-## Aggressive Creature
-An enemy that patrols the map and attacks Lily if she moves too close to it. It acts as the main threat to Lily's survival throughout the game.
-
-Although it is possessable, it does not provide the player with any unique abilities as opposed to the other creatures. Instead, the player will be able to move the creature away from Lily's path.
+## Aggressive Creature (WIP Name)
+An enemy that patrols the map and attacks Lily if she moves too close to it. 
+When possessed, the creature can be used to attack other creatures, removing them as an obstacle.
 
 ## Pusher (WIP name)
 A creature with immense strength. When possessed, Pushers can be used to push objects in the world. 
@@ -47,10 +46,9 @@ Upon being possessed, the player unlocks the ability to:
 
 # The Level
 ## Seedlings
-Seedlings are our unique mechanic we have added for our levels.
 Seedlings appear as small buds that can be possessed by the ghost to stimulate its growth. Depending on its direction of growth, it will grow into various plants. These include:
-* Upwards - Will grow into vertical platforms (Mushrooms?)
-* Downwards - Will grow into climbable/swingable plantation (Vines)
+* Upwards - Will grow into walls (Mushrooms?)
+* Downwards - Will grow into climbable/swingable vines
 * Sideways - Will grow into horizontal platforms (Leaves?)
 
 ### Vines
