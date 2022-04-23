@@ -58,7 +58,9 @@ Seedlings appear as small buds that can be possessed by the ghost to stimulate i
 Vines are our game's version of ladders commonly featured in other 2D platformer games. Additionally, it will also function as a swingable object used by the [monkey creature](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#monkey-creature-wip-name).
 
 ## "Weak" Platforms
--
+These are platforms which will break if a character that is too "heavy" passes over it. 
+
+Lily will be able to traverse these platforms without fear of breaking them. This allows the player to use these platforms as an additional method of keeping Lily safe from the creatures.
 
 ## Spikes
 -
