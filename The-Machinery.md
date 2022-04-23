@@ -16,7 +16,7 @@ As the ghost, the player will be able to move without being hindered by obstacle
 However, the Ghost cannot pass through [Sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery/#seals) Objects or Walls.
 
 ### Possession
-The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. 
+The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. When leaving possession of a creature, the creature will be dazed and remain passive for a brief moment before resuming its usual behaviour. 
 
 ## Lily
 The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods.
@@ -33,8 +33,7 @@ An enemy that patrols the map and attacks Lily if she moves too close to it. It 
 Although it is possessable, it does not provide the player with any unique abilities as opposed to the other creatures. Instead, the player will be able to move the creature away from Lily's path.
 
 ## Pusher (WIP name)
-A large creature with . When possessed, Pushers can be used to push objects in the world. 
-*Possessable
+A creature with immense strength. When possessed, Pushers can be used to push objects in the world. 
 
 ## Monkey Creature (WIP name)
 An enemy that will function as the main platforming creature used by the player. Whilst not possessed, they will be static and will attack Lily if she moves too close.
