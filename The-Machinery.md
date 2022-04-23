@@ -17,6 +17,12 @@ As a ghost, the player will be able to move without being restricted by ordinary
 ### Possession
 The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object.
 
+##Lily
+The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods 
+
+###The Butterfly
+
+
 # Enemies
 ## Aggressive Creature
 An enemy that patrols the map and attacks Lily if she moves too close to it. It acts as the main threat to Lily's survival throughout the game.
