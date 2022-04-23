@@ -41,12 +41,14 @@
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587447-9ba1cbbc-6142-4aee-be31-8c8cdabe03c8.png" width="383" height="804">
 
+**Version 1**
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587480-3ce57916-ce08-421c-912d-aa5319c3e1cf.png" width="480" height="270">
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587511-bed3728f-e7dc-4212-b25d-a29c2596fa30.png" width="480" height="270">
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/163587497-0d9f4ed7-49cc-4c80-a325-3447f99c6f11.png" width="480" height="270">
 
+**Version 2**
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/164909043-68db2030-dfde-4690-be7b-df2d5bf5858f.png" width="480" height="270">
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/88582446/164909044-2dc013bf-7d81-4339-ae76-e288d535cfc0.png" width="480" height="270">
