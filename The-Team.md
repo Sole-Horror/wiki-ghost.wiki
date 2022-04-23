@@ -8,4 +8,4 @@ Luke brings over ten years of experience with the Unity engine. He is responsibl
 ## Christine Lopez
 _Environment Artist_
 
-Aspiring concept artist. Christine uses Photoshop to create the environmental designs and environmental assets of the game.
+Aspiring concept artist. Christine uses Adobe Photoshop to create the environmental designs and environmental assets of the game.
