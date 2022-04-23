@@ -47,10 +47,14 @@ Upon being possessed, the player unlocks the ability to:
 
 # The Level
 ## Seedlings
--
+Seedlings are our unique mechanic we have added for our levels.
+Seedlings appear as small buds that can be possessed by the ghost to stimulate its growth. Depending on its direction of growth, it will grow into various plants. These include:
+* Upwards - Will grow into vertical platforms (Mushrooms?)
+* Downwards - Will grow into climbable/swingable plantation (Vines)
+* Sideways - Will grow into horizontal platforms (Leaves?)
 
-## Vines
--
+### Vines
+Vines are our game's version of ladders commonly featured in other 2D platformer games. Additionally, it will also function as a swingable object used by the [monkey creature](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#monkey-creature-wip-name).
 
 ## "Weak" Platforms
 -
