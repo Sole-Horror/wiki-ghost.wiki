@@ -47,12 +47,18 @@ Upon being possessed, the player unlocks the ability to:
 A creature which spews forth rolling projectiles. When active, the creature creates rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact. Otherwise the projectile will crumble upon colliding with a wall. When possessed, the player can manually fire the boulders. Boulders fired in this manner are harmless to Lily.
 
 ## Bubble Spewer
+A creature which spits out a moving block (bubble) in the direction it is facing. This block can be stepped on and will break upon collision with a wall. 
+
+Although the blocks can be used by the player to traverse the level, it may also impede their movement by pushing them off of platforms. 
 
 ## Pop Up Enemy
+A creature based on Mario's piranha plant. Every few seconds, it will pop up and kill any character standing above it, before returning to the ground. 
 
 ## Small Creature
+A creature that is smaller than the other creatures which allows it to move through shorter passages. 
 
 ## Stalking Enemy
+A creature that will be wandering around the level, purposely looking for Lily. If Lily is not hidden, it will slowly move towards her until it is close enough to kill her.
 
 ***
 
