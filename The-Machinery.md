@@ -14,7 +14,7 @@ As the ghost, the player will be able to move without being hindered by obstacle
 * Move without being affected by gravity
 * Move through walls, objects and other characters
 
-However, the Ghost cannot pass through [Sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery/#seals) Objects or Walls.
+However, the Ghost cannot pass through [Sealed](#seals) Objects or Walls.
 
 ### Possession
 The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. When leaving possession of a creature, the creature will be dazed and remain passive for a brief moment before resuming its usual behaviour. 
@@ -70,7 +70,7 @@ Seedlings appear as small buds that can be possessed by the ghost to stimulate i
 * Sideways - Will grow into horizontal platforms (Leaves?)
 
 ### Vines
-Vines are our game's version of ladders commonly featured in other 2D platformer games. Additionally, it will also function as a swingable object used by the [monkey creature](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#monkey-creature-wip-name).
+Vines are our game's version of ladders commonly featured in other 2D platformer games. Additionally, it will also function as a swingable object used by the [monkey creature](#monkey-creature-wip-name).
 
 ## "Weak" Platforms
 These are platforms which will break if a character that is too "heavy" passes over it. 
