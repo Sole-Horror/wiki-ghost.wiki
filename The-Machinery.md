@@ -13,7 +13,7 @@ The Ghost is the protagonist and player controlled character of Lost Lily.
 As the ghost, the player will be able to move without being hindered by obstacles. This includes being able to:
 * Move without being affected by gravity
 * Move through walls, objects and other characters
-However, the Ghost cannot pass through [Sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery/_edit#seals) Objects or Walls.
+However, the Ghost cannot pass through [Sealed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery/#seals) Objects or Walls.
 
 ### Possession
 The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. 
