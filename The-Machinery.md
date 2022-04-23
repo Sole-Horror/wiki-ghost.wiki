@@ -64,13 +64,13 @@ These are platforms which will break if a character that is too "heavy" passes o
 Lily will be able to traverse these platforms without fear of breaking them. This allows the player to use these platforms as an additional method of keeping Lily safe from the creatures.
 
 ## Spikes
--
+A simple ground trap that kills any character (except the ghost) which steps on it. 
 
 ## Elevator Platforms
--
+A platform which is able to move up and down. Upon being possessed, the player will be able to raise or lower the platform as they wish. 
 
 ## Safe Zones
--
+Areas scattered across levels where Lily is able to stand in without fear of being attacked by the wandering threats. 
 
 ## Puzzle Mechanics
 
