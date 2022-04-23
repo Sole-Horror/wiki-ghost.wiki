@@ -21,9 +21,9 @@ The ghost is able to take possession of creatures and objects within the Interst
 The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods 
 
 ### The Butterfly
+-
 
-
-# Enemies
+# The Enemy
 ## Aggressive Creature
 An enemy that patrols the map and attacks Lily if she moves too close to it. It acts as the main threat to Lily's survival throughout the game.
 
@@ -40,3 +40,22 @@ Upon being possessed, the player unlocks the ability to:
 * Climb up platforms
 * Swing from vines
 * Pick up items
+
+# The Level
+## Seedlings
+-
+
+## Vines
+-
+
+## "Weak" Platforms
+-
+
+## Spikes
+-
+
+## Elevator Platforms
+-
+
+## Safe Zones
+-
