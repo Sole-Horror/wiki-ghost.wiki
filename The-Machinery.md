@@ -20,10 +20,18 @@ However, the Ghost cannot pass through [Sealed](#seals) Objects or Walls.
 The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. When leaving possession of a creature, the creature will be dazed and remain passive for a brief moment before resuming its usual behaviour. 
 
 ## Lily
-The escort target of the game is Lily. The player will be unable to directly control her movements and will instead direct her using other methods.
+Lily is the escort target of the game. The player will be unable to directly control her and will instead have to use the butterfly to direct her movements.
+### Behaviour
+Whenever she is in a certain radius of the [butterfly](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#butterfly), she will move towards its direction regardless of the danger. She will naturally jump and/or climb depending on if it’s required in her path.
+### Possessed
+Lily is unable to be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
 
-### The Butterfly
--
+## The Butterfly
+As the ghost is an ethereal being, it was necessary to add a method that allows the player to control Lily’s movements without conceding the experience of an escort game. The butterfly takes this role as the director of Lily’s movements.
+### Behaviour
+It will slowly move around; however, it will not move too far from its initial resting point. (TBD)
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player will be able to move the butterfly freely through the map. ([Lily will follow along if they are in close proximity of her.](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#Lily))
 
 ***
 
@@ -94,7 +102,7 @@ It will periodically rise out of the ground, killing any character that is in it
 This creature cannot be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
 
 
-## Small Creature
+## Small Creature (Name WIP)
 A small creature that scurries around the forest. It makes use of its small size to travel safely through small passages. 
 ### Behaviour 
 TBD
