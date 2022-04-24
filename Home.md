@@ -12,7 +12,6 @@ _Lost Lily_ is a 2D puzzle platformer where you play as a ghost in the Interstic
    - [Environment Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Art-and-Design#environment-design)
    - [Character Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Art-and-Design#character-design)
    - [Creature Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Art-and-Design#creature-design)
-   - [Font Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Art-and-Design#font-design)
    - [UI Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Art-and-Design#ui-design)
 
 **B**
@@ -21,6 +20,7 @@ _Lost Lily_ is a 2D puzzle platformer where you play as a ghost in the Interstic
 **E**
 * [[Extras]]
    - [Draft Level Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Extras#draft-level-design)
+   - [Font Design](https://github.com/Sole-Horror/wiki-ghost/wiki/Extras#font-design)
 
 **T**
 * [[The Machinery]]
