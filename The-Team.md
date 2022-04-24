@@ -10,15 +10,15 @@ _Software Developer Team Lead_
 
 Luke brings over ten years of experience with the Unity engine. He is responsible for the software architecture and component breakdown of the game. He also manages the git, and may be used as a sacrifice in the event of game breaking bugs.
 
-## Christine Lopez
-_Environment Artist_
-
-Aspiring concept artist. Christine uses Adobe Photoshop to create the environmental designs and environmental assets of the game.
-
 ## Georgia Nicholas
 _Lead Artist | 2D Artist_
 
 Georgia is an aspiring concept character artist and provides continuous developing skills within the art work. She has had experiences in other minor projects as the artist and provided strong art directions but, for this game, is more responsible for communicating with other leads and all artists as the lead artist. 
+
+## Christine Lopez
+_Environment Artist | 2D Artist_
+
+Aspiring concept artist. Christine has been illustrating and bringing fictional narratives to life for many years. For this project, she is using Adobe Photoshop to create the environmental designs and environmental assets of the game.
 
 ## Cameron Strachan
 _Writer | Designer_
