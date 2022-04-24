@@ -1,5 +1,10 @@
 Who is in the team and what skills will they bring to your project? Roles and responsibilities
 
+## James Greenwood
+_Project Lead | 2D Artist_
+
+James is an aspiring game designer and concept artist, they conceptualise the game, create creature designs and is responsible for the team and production as a whole.
+
 ## Luke A. Sutherland
 _Software Developer Team Lead_
 
@@ -9,11 +14,6 @@ Luke brings over ten years of experience with the Unity engine. He is responsibl
 _Environment Artist_
 
 Aspiring concept artist. Christine uses Adobe Photoshop to create the environmental designs and environmental assets of the game.
-
-## James Greenwood
-_Project Lead | 2D Artist_
-
-James is an aspiring game designer and concept artist, they conceptualise the game, create creature designs and is responsible for the team and production as a whole.
 
 ## Georgia Nicholas
 _Lead Artist | 2D Artist_
