@@ -7,4 +7,7 @@ Our game is focused on the atmosphere and the feeling of being within a dark, dr
 
 Unlike Video game consoles: The PC has a wide market that doesn't require expensive and restrictive development kits, while still providing a wide range of the player input methods that modern games require. 
 
+Also given the current pandemic climate, the demand for digital download formats has risen. PC games are primarily sold online in digital download formats, which can be quickly downloaded due to the greater ease of access to the internet and wider bandwidth in recent years.
+
 While video game consoles are still quite popular, having the knowledge and understanding of how they will work becomes challenging. We are a team that are not familiar with working on consoles, rather PC, so the achievability of a PC game is far better than a console game. 
+
