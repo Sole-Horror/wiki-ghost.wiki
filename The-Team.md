@@ -24,3 +24,8 @@ Aspiring concept artist. Christine has been illustrating and bringing fictional 
 _Writer | Designer_
 
 Cameron is an aspiring game designer and fiction author. He is responsible for the development and expansion of the game's story, narrative, and additional lore segments. He has over a year's worth of experience running and developing an expansive narrative experience using Wizards of The Coast's Dungeons & Dragons&trade;, and several more years developing imagination sparking fictional scenarios.
+
+## Anson Hsiao
+_Level Designer_
+
+Anson is an aspiring game designer who is responsible for the development and design of the levels and puzzles for this project. 
