@@ -1,4 +1,3 @@
-The schedule
-Detailed schedule broken down into tasks, milestones, deliverables and dependencies across the remaining weeks of Semester
-The wiki may also include pages for additional or archival project reference / details, such as:
+
+[Lost_Lily_GanttChart_Version01.pdf](https://github.com/Sole-Horror/wiki-ghost/files/8549720/Lost_Lily_GanttChart_Version01.pdf)
 
