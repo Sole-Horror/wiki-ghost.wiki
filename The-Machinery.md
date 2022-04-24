@@ -7,7 +7,7 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 
 ## The Ghost
-The Ghost is the protagonist and player controlled character of Lost Lily. 
+The Ghost is the protagonist and player controlled character of Lost Lily. The goal of the Ghost is to lead [Lily](#lily) safely through the world, using their abilities as a ghost to accomplish said goal.
 
 ### Incorporeal Body
 As the ghost, the player will be able to move without being hindered by obstacles. This includes being able to:
