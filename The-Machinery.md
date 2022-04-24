@@ -35,6 +35,10 @@ Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machin
 ***
 
 # The Enemy
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/102201978/164975595-cb8071a1-b312-4a13-aae8-60557ecbf2cc.png)
+
+
 ## Aggressive Creature (Name WIP)
 An aggressive creature that attacks anyone and anything that is brave enough to come close to it.
 ### Behaviour
