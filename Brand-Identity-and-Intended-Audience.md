@@ -8,7 +8,7 @@ Substantiate your claim with reference to government, industry or academically-s
 # Brand Identity
 Lost Lily is a 2D atmospheric puzzle-platformer. However, compared to other games of the genre, the player does not have direct control of the main character, but rather escorts them. The player controlled character also has limited agency in the world, relying on possessing others in order to manipulate the world. Combined with an eerie and horror aesthetic, Lost Lily is a suspenseful escape from a dangerous world, where vigilance and attentiveness is required. 
 
-We want to our players to grow protective of the escort character while also keeping them in suspense of the dangers ahead. To feel a sense of relief and accomplishment when they reach the goal.
+We want our players to grow protective of the escort character while also keeping them in suspense of the dangers ahead. To feel a sense of relief and accomplishment when they reach the goal.
 
 There are a few flaws with the concept of escorting in video games and we aim to rectify the mistakes made by other developers. Bad AI can be frustrating to deal with and poorly designed characters can cause the player to lose interest in protecting the escort character. We plan to implement more intelligent AI and develop a character that players want to protect and they can empathise with. 
 
