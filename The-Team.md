@@ -23,4 +23,4 @@ Georgia is an aspiring concept character artist and provides continuous developi
 ## Cameron Strachan
 _Writer | Designer_
 
-Cameron is an aspiring game designer and fiction author. He is responsible for the development and expansion of the game's story, narrative, and additional lore segments. He has over a year's worth of experience running and developing an expansive narrative experience using Wizards of The Coasts Dungeons & Dragons&trade;, and several more years developing imagination sparking fictional scenarios.
+Cameron is an aspiring game designer and fiction author. He is responsible for the development and expansion of the game's story, narrative, and additional lore segments. He has over a year's worth of experience running and developing an expansive narrative experience using Wizards of The Coast's Dungeons & Dragons&trade;, and several more years developing imagination sparking fictional scenarios.
