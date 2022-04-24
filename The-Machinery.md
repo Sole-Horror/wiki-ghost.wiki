@@ -10,21 +10,20 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 The Ghost is the protagonist and player controlled character of Lost Lily. The goal of the Ghost is to lead [Lily](#lily) safely through the world, using their abilities as a ghost to accomplish said goal.
 
 ### Incorporeal Body
-As the ghost, the player will be able to move without being hindered by obstacles. This includes being able to:
+As the Ghost, the player will be able to move without being hindered by obstacles. This includes being able to:
 * Move without being affected by gravity
 * Move through walls, objects and other characters
 
 However, the Ghost cannot pass through [Sealed](#seals) Objects or Walls.
 
 ### Possession
-The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost may potentially have access to a unique ability/action tied to the creature/object. When leaving possession of a creature, the creature will be dazed and remain passive for a brief moment before resuming its usual behaviour. 
+The ghost is able to take possession of creatures and objects within the Interstice. While possessing a creature/object, the ghost will have access to a unique set of abilities/actions tied to the creature/object. When leaving possession of a creature, the creature will be dazed and remain passive for a brief moment before resuming its usual behaviour. 
 
 ## Lily
-Lily is the escort target of the game. The player will be unable to directly control her and will instead have to use the butterfly to direct her movements.
+Lily is the deuteragonist of Lost Lily. Lily is a child lost within the Interstice that the Ghost must safely escort out of the world. However, unlike the creatures and objects found within the Interstice, she cannot be possessed and must instead be lead by possessing the [Butterfly](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#butterfly).
+
 ### Behaviour
-Whenever she is in a certain radius of the [butterfly](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#butterfly), she will move towards its direction regardless of the danger. She will naturally jump and/or climb depending on if it’s required in her path.
-### Possessed
-Lily is unable to be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
+Whenever she is in a certain radius of the [butterfly](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#butterfly), she will move towards its direction. She will naturally jump and/or climb depending on if it’s required in her path. However, if there is a dangerous creature or the Ghost approaches her without possessing the Butterfly, Lily will run away until the creature/Ghost is out of her vision.
 
 ## The Butterfly
 As the ghost is an ethereal being, it was necessary to add a method that allows the player to control Lily’s movements without conceding the experience of an escort game. The butterfly takes this role as the director of Lily’s movements.
