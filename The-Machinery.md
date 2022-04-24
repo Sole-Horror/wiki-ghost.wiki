@@ -28,37 +28,90 @@ The escort target of the game is Lily. The player will be unable to directly con
 ***
 
 # The Enemy
-## Aggressive Creature (WIP Name)
-An enemy that patrols the map and attacks Lily if she moves too close to it. 
-When possessed, the creature can be used to attack other creatures, removing them as an obstacle.
+## Aggressive Creature (Name WIP)
+An aggressive creature that attacks anyone and anything that is brave enough to come close to it.
+### Behaviour
+It will be in a constant state of aggression as it wanders around the level. If Lily comes into close proximity, it will be alerted and attempt to attack her.  
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player gains the following ability:
+- Able to attack other creatures
 
-## Pusher (WIP name)
-A creature with immense strength. When possessed, Pushers can be used to push objects in the world. 
 
-## Monkey Creature (WIP name)
-An enemy that will function as the main platforming creature used by the player. Whilst not possessed, they will be static and will attack Lily if she moves too close.
+## Block Pusher (Name WIP)
+A subdued creature that rarely bothers with other beings, and instead prefers using its immense strength to alter the environment. 
+### Behaviour
+TBD (Maybe charges at Lily, or it can be a passive creature)
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player gains the following ability:
+- Able to push around Blocks
+### Blocks
+These are heavy objects which can only be moved by the Block Pusher. These will function as a regular platform and as such, can be jumped on by characters. 
+Blocks are able to be stacked to create higher platforms.
 
-Upon being possessed, the player unlocks the ability to:
-* Climb up platforms
-* Swing from vines
-* Pick up items
 
-## Boulder Spewer
-A creature which spews forth rolling projectiles. When active, the creature creates rolling projectiles periodically. The generated projectiles can kill Lily if she does not avoid them. Other creatures hit by the projectile may be killed or harmed upon impact. Otherwise the projectile will crumble upon colliding with a wall. When possessed, the player can manually fire the boulders. Boulders fired in this manner are harmless to Lily.
+## Monkey Creature (Name WIP)
+A small but agile creature that shares many similarities to that of a monkey.  
+_It will function as the main platforming creature the player can use to interact with the level._
+### Behaviour
+It will be hanging from vines or platforms and will usually be stationary. If Lily walks below, it will be enraged and immediately jump down to attack her. 
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player gains the following abilities:
+- Able to climb and swing from [Vines](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#vines)
+- Able to pick up [Keys](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#locked-doors) and [Flowers](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#flowers)
 
-## Bubble Spewer
-A creature which spits out a moving block (bubble) in the direction it is facing. This block can be stepped on and will break upon collision with a wall. 
 
-Although the blocks can be used by the player to traverse the level, it may also impede their movement by pushing them off of platforms. 
+## Boulder Spewer (Name WIP)
+A sedentary creature that churns out boulders inside its body before spewing them out at any threats, or just for fun.
+### Behaviour
+It will be typically stationary and when active will periodically shoot out rolling projectiles in the direction it is facing. 
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player gains the following abilities:
+- Able to manually fire the projectiles at will
+- Able to change the direction of the creature
+### Projectiles
+The generated projectiles will continuously roll in a direction, only stopping upon collision with a character or wall. Upon collision with a character, the latter will be harmed or killed.
 
-## Pop Up Enemy
-A creature based on Mario's piranha plant. Every few seconds, it will pop up and kill any character standing above it, before returning to the ground. 
+Projectiles manually fired by the player will not affect Lily.
+
+
+## Bubble Spewer (Name WIP)
+A sedentary creature that continuously spits out bubbles.
+### Behaviour
+It will be typically stationary and will periodically shoot out moving blocks in the targeted direction.
+### Possessed
+This creature cannot be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
+### Bubbles
+Bubbles shot out by the Bubble Spewer continuously float in the targeted direction before breaking upon collision with a wall or platform.
+
+Characters will be able to jump on them to traverse the level. Although it can be used in this way, they will also impede their movements by continuously pushing them in its direction upon collision.
+
+
+## Pop Up Enemy (Name WIP)
+A stealthy and cunning creature that lives underground. It will lure its prey above its habitat before popping up and killing them.
+### Behaviour
+It will periodically rise out of the ground, killing any character that is in its range before returning. 
+### Possessed
+This creature cannot be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
+
 
 ## Small Creature
-A creature that is smaller than the other creatures which allows it to move through shorter passages. 
+A small creature that scurries around the forest. It makes use of its small size to travel safely through small passages. 
+### Behaviour 
+TBD
+### Possessed
+Upon being [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession), the player gains the following abilities:
+- Able to move through shorter passages
+- Able to move across ["weak" platforms](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#weak-platforms)
+- Able to pick up [Keys](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#locked-doors) and [Flowers](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#flowers)
 
-## Stalking Enemy
-A creature that will be wandering around the level, purposely looking for Lily. If Lily is not hidden, it will slowly move towards her until it is close enough to kill her.
+
+## Stalking Enemy (Name WIP)
+A stealthy creature that creeps around the forest slowly tracking its prey before rapidly killing them. It seems to be targeting Lily.
+### Behaviour
+It will patrol around the level and will slowly inch towards Lily’s direction, provided she is not hidden, and upon getting close enough, will lunge towards and kill her.
+### Possessed
+This creature cannot be [possessed](https://github.com/Sole-Horror/wiki-ghost/wiki/The-Machinery#possession).
+
 
 ***
 
