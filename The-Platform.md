@@ -3,3 +3,9 @@ What delivery platform do you propose (web, mobile, PC, etc) and why?
 Why is your project uniquely suited to this/these platform/s
 Research this component and provide a brief, evidence-based argument to support your platform selection
 
+
+## PC Gaming
+
+Our game will only be available for PC gaming. This is one of the largest and most accessible platforms for people to get involved with games. As of 2020, approximately 1.75 million users were recorded for PC gaming. 
+
+Our game is focused on the atmosphere and the feeling of being within a dark, dreary forest. For many cases, playing on a PC will be much more visually appealing and sharper in colour - or monochromatic tones in our case. Additionally, the PC allows for players to have access to a range of controllers that feel are more comfortable for them. 
