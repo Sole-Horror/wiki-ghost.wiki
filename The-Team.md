@@ -14,3 +14,8 @@ Aspiring concept artist. Christine uses Adobe Photoshop to create the environmen
 _Project Lead | 2D Artist_
 
 James is an aspiring game designer and concept artist, they conceptualise the game, create creature designs and is responsible for the team and production as a whole.
+
+## Georgia Nicholas
+_Lead Artist | 2D Artist_
+
+Georgia is an aspiring concept character artist and provides continuous developing skills within the art work. She has had experiences in other minor projects as the artist and provided strong art directions but, for this game, is more responsible for communicating with other leads and all artists as the lead artist. 
