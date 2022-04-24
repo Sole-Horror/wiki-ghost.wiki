@@ -1,5 +1,3 @@
-Who is in the team and what skills will they bring to your project? Roles and responsibilities
-
 ## James Greenwood
 _Project Lead | 2D Artist_
 
@@ -24,6 +22,11 @@ Aspiring concept artist. Christine has been illustrating and bringing fictional 
 _Writer | Designer_
 
 Cameron is an aspiring game designer and fiction author. He is responsible for the development and expansion of the game's story, narrative, and additional lore segments. He has over a year's worth of experience running and developing an expansive narrative experience using Wizards of The Coast's Dungeons & Dragons&trade;, and several more years developing imagination sparking fictional scenarios.
+
+## Alexander Quach
+_Design Lead | Gameplay Designer_
+
+Alex is a game developer in the works. He is responsible for overseeing the development and design of Lost Lily, along with developing the core gameplay and mechanics. He has a vast knowledge of genres of games and strong development focus towards the user experience.
 
 ## Anson Hsiao
 _Level Designer_
