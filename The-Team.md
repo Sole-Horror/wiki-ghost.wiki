@@ -34,6 +34,6 @@ _Level Designer_
 Anson is an aspiring game designer who is responsible for the development and design of the levels and puzzles for this project.
 
 ## Kharis Leung
-_UI designer | Gameplay designer
+_UI designer | Gameplay designer_
 
 Kharis is an aspiring UI/UX designer who is responsible for all the UI for this project, along with helping out on the gameplay as a whole. He also help out with the player's experience side of the game as part of the UX design.
