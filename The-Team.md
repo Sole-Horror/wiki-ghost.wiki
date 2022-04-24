@@ -19,3 +19,8 @@ Aspiring concept artist. Christine uses Adobe Photoshop to create the environmen
 _Lead Artist | 2D Artist_
 
 Georgia is an aspiring concept character artist and provides continuous developing skills within the art work. She has had experiences in other minor projects as the artist and provided strong art directions but, for this game, is more responsible for communicating with other leads and all artists as the lead artist. 
+
+## Cameron Strachan
+_Writer_
+
+Cameron is an aspiring game designer and fiction author. He is responsible for the development and expansion of the game's story, narrative, and additional lore segments. He has over a year's worth of experience running a current narrative experience using Dungeons & Dragons, and several more years developing imagination sparking fictional scenarios.
