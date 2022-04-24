@@ -21,9 +21,9 @@ Our game is targeted towards the younger generation of gamers, aged 15-34. Peopl
 ![major-market-segmentatio](https://user-images.githubusercontent.com/102201978/164973258-9b193cd2-9eeb-466b-82cb-365ae5320f17.png)
 
 ## Interests
-Our game is marketed towards an audience with an interest in the puzzle platform genre as well as the horror/thriller genre. In recent years, a number of games have seen commercial in their respective genres. Super Mario Odyssey and Kirby and the Forgotten Land are popular platform games with "possessing" as a core mechanic within their games. In SMO, players are able to capture and take control of enemies and objects in order to use their powers/abilities to explore and defeat their enemies. Likewise in Kirby, the main character can absorb defeated enemies to take on their powers to defeat more enemies.  Fans of these two games may find common ground with Lost Lily's possession mechanic.
+Our game is marketed towards an audience with an interest in the puzzle platform genre as well as the horror/thriller genre. In recent years, a number of games have seen commercial in their respective genres. Super Mario Odyssey (SMO) and Kirby and the Forgotten Land are popular platform games with "possessing" as a core mechanic within their games. In SMO, players are able to capture and take control of enemies and objects in order to use their powers/abilities to explore and defeat their enemies. Likewise in Kirby, the main character can absorb defeated enemies to take on their powers to defeat more enemies. Fans of these two games may find common ground with Lost Lily's possession mechanic.
 
-Limbo, another atmospheric puzzle platformer, has seen significant commercial success with their horror/thriller aesthetic. 
+Limbo, an atmospheric puzzle platformer, has seen significant commercial success with their horror/thriller aesthetic. Limbo features a monochromatic colour scheme accompanied by an eerie soundtrack and sound effects which evoke unsettling feelings of fear and suspense, feelings of which we hope to evoke with own own music and art. Limbo players may find a parallel aesthetic with our game.
 
 
 
