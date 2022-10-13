@@ -3,7 +3,7 @@
 Welcome to the wiki-ghost wiki!
 
 ## The Concept
-_Lost Lily_ is a 2D puzzle platformer where you play as a ghost in the Interstice, a dangerous realm between the living and the astral. Your goal is to guide a lost child to safety. To do that you’ll possess the objects and creatures throughout the stage to solve environment-based puzzles and open up pathways for the child. Your goal is to get the child to the end of each level unharmed, while avoiding the enemies that stand in your way.
+_Lost Lily_ is a 2D puzzle platformer where you play as a ghost in the Interstice, a dangerous realm between the living and the spiritual. Your goal is to guide a lost child to safety. To do that you’ll possess the objects and creatures throughout the stage to solve environment-based puzzles and open up pathways for the child. Your goal is to get the child to the end of each level unharmed, while avoiding the enemies that stand in your way.
 
 ## Index
 **A**
